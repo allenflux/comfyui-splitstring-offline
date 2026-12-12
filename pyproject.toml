@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-splitstring-offline"
+description = "Offline-ready, memory-guarded repackaging of ComfyUI-SplitString with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "1.0.1"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-splitstring-offline"
+Upstream = "https://github.com/brayevalerien/ComfyUI-SplitString.git"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "ComfyUI-SplitString (Offline)"
+Icon = ""
